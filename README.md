@@ -74,6 +74,16 @@ I try to work on complex problems, understand systems beyond the surface level, 
 
 # Projects
 
+### Healthcare & Digital Health
+
+| Project | Description | Stack | Link |
+|---|---|---|---|
+| **MedFilo Inc.** | Digital health data management platform for securely storing, verifying, and sharing medical records. Supports identity verification, QR-based health status sharing, vaccination records, STI test results, and healthcare provider workflows. Built around HIPAA-aligned infrastructure and data protection. | AWS · Cloud Infrastructure · Healthcare Data Security | [Live](https://medfilo.com) |
+| **OraFile** | Digital dental implant passport platform for secure management of implant records and clinical documentation. Worked on AWS infrastructure, secure authentication, and healthcare data protection. | AWS · ECS/Fargate · RDS · KMS · Keycloak · JWT | [Live](https://orafile.com) |
+| **Tibiboo (formerly LeJournal)** | Digital pregnancy and family memory platform, available across web and mobile applications. Helps parents document pregnancy milestones, capture personal experiences, and preserve memories throughout their family's journey. | Web · Mobile Applications | [Live](https://tibiboo.com) |
+
+---
+
 ### AI Products & Intelligent Applications
 
 | Project | Description | Stack | Link |
@@ -81,12 +91,11 @@ I try to work on complex problems, understand systems beyond the surface level, 
 | **RecruitMyself** | AI recruitment platform with ATS resume scoring, CV optimization, and job matching. Built for a Dubai-based hiring company. | MERN · LLM Integrations · PDF/DOCX | [Live](https://recruitmyself.com) |
 | **LovEdu** | AI academic assistant that helps university students understand course material, university policies, student rights, and academic referencing. | AI · LLM · RAG | [Live](https://lovedu.ai) |
 | **MentalClick** | AI mental performance coaching platform for athletes, with tools for daily readiness checks, competition preparation, and mental resilience. | AI · Web Application | [Live](https://mentalclick.io) |
-| **Hack The Room** | AI-driven cybersecurity learning platform with gamified SQL injection training and RAG-based adaptive hints. Supports GPT and local LLaMA backends. | Flask · Python · RAG · LLM | - |
+| **Hacker's Room** | AI-driven cybersecurity learning platform with gamified SQL injection training and RAG-based adaptive hints. Supports GPT and local LLaMA backends. | Flask · Python · RAG · LLM | - |
 | **AI Children's Book Generator** | SaaS for generating consistent children's book series with character visual consistency, story continuity, safety filters, and document exports. | LLM · Knowledge Graphs · RAG · Next.js | - |
 | **JobFit EU** | AI resume optimization platform using document extraction and GPT-based keyword analysis and rewriting to produce ATS-friendly resumes. | LlamaParse · GPT-4 · Next.js | [Live](https://job-fit.net) |
 | **Sentinel.AI** | SOC platform for threat monitoring, AI-assisted incident analysis, MITRE ATT&CK mapping, and SIEM/EDR data ingestion. | MERN · OpenAI · MongoDB | - |
-| **RecyCool Concepts** | Waste collection platform with AI-based plastic valuation, pickup scheduling, driver tracking, and wallet payouts. | MERN · JWT · Image Recognition | [Live](https://recycoolconcepts.com) |
-| **VFP - SkyHarvest** | Vertical farming management platform with IoT sensor ingestion, crop monitoring, yield optimization, and real-time dashboards. | Next.js · Node.js · PostgreSQL · ML | - |
+| **RecyCool Concepts** | Waste collection platform with AI-based plastic valuation, pickup scheduling, driver tracking, and wallet payouts. | MERN · JWT · Image Recognition | [Live](https://recycoolconcepts.com) | - |
 
 ---
 
