@@ -15,15 +15,19 @@
 
 # About
 
-BS Cybersecurity student at FAST-NUCES Islamabad (CGPA 3.64, 5x Dean's List). 50+ production systems shipped across full stack development, AI engineering, and DevSecOps. Currently contracted at [MedFilo Inc.](https://medfilo.com), and [Markhor Systems Limited](https://markhorsystems.com).
+I am a software engineer with a focus on AI engineering and cybersecurity. Over the years, I have worked on everything from AI-powered products and business automation to cloud infrastructure and application security. 
+
+I build software and AI automation solutions with [SevenLabs](https://sevenlabs.site).
+
+I try to work on complex problems, understand systems beyond the surface level, and turn ideas into things people can actually use and pay for.
 
 ---
 
 # Currently Working On
 
-- RAG pipelines and computer vision workflows at Markhor Systems Limited
-- HIPAA-aligned AWS infrastructure at MedFilo Inc. (OraFile platform)
-- CTF Platforms and challenges development (FreeLance)
+- Vulnerability management and application security at Mobilink Bank, working with Rapid7 InsightVM / Nexpose.
+- AI-powered applications and workflow automation through SevenLabs.
+- Exploring application security, infrastructure security, and practical security automation.
 
 ---
 
@@ -69,52 +73,75 @@ BS Cybersecurity student at FAST-NUCES Islamabad (CGPA 3.64, 5x Dean's List). 50
 
 ---
 
+
 # Projects
 
-### Infrastructure & DevSecOps
+### AI Products & Intelligent Applications
 
 | Project | Description | Stack | Link |
-|--------|-------------|-------|------|
-| **Apex VPN** | VPN platform across 500+ nodes, 20+ countries. iOS, Android, Web, Chrome Extension. AES-256, zero-logs, RAM-only servers. | Ansible · DigitalOcean · Vultr · Next.js · Docker · Nginx | [Live](https://apexvpn.tech) |
-| **OraFile - MedFilo Inc.** | HIPAA-oriented dental implant passport platform. AWS Fargate, RDS, KMS, Keycloak, JWT auth. | AWS · Docker · Keycloak · JWT | [Live](https://orafile.com) |
-| **CDN Utility** | Production-grade Cloudinary asset management dashboard. Signed server-side uploads, batch processing, transformation playground, CSP-hardened architecture. | Next.js · TypeScript · Cloudinary · Zustand · Tailwind | [Live](https://cdnutility.vercel.app) · [Repo](https://github.com/AbdulAHAD968/CDN-Utility) |
+|---|---|---|---|
+| **RecruitMyself** | AI recruitment platform with ATS resume scoring, CV optimization, and job matching. Built for a Dubai-based hiring company. | MERN · LLM Integrations · PDF/DOCX | [Live](https://recruitmyself.com) |
+| **LovEdu** | AI academic assistant that helps university students understand course material, university policies, student rights, and academic referencing. | AI · LLM · RAG | [Live](https://lovedu.ai) |
+| **MentalClick** | AI mental performance coaching platform for athletes, with tools for daily readiness checks, competition preparation, and mental resilience. | AI · Web Application | [Live](https://mentalclick.io) |
+| **Hack The Room** | AI-driven cybersecurity learning platform with gamified SQL injection training and RAG-based adaptive hints. Supports GPT and local LLaMA backends. | Flask · Python · RAG · LLM | - |
+| **AI Children's Book Generator** | SaaS for generating consistent children's book series with character visual consistency, story continuity, safety filters, and document exports. | LLM · Knowledge Graphs · RAG · Next.js | - |
+| **JobFit EU** | AI resume optimization platform using document extraction and GPT-based keyword analysis and rewriting to produce ATS-friendly resumes. | LlamaParse · GPT-4 · Next.js | [Live](https://job-fit.net) |
+| **Sentinel.AI** | SOC platform for threat monitoring, AI-assisted incident analysis, MITRE ATT&CK mapping, and SIEM/EDR data ingestion. | MERN · OpenAI · MongoDB | - |
+| **RecyCool Concepts** | Waste collection platform with AI-based plastic valuation, pickup scheduling, driver tracking, and wallet payouts. | MERN · JWT · Image Recognition | [Live](https://recycoolconcepts.com) |
+| **VFP - SkyHarvest** | Vertical farming management platform with IoT sensor ingestion, crop monitoring, yield optimization, and real-time dashboards. | Next.js · Node.js · PostgreSQL · ML | - |
 
 ---
 
-### AI Platforms & SaaS
+### Cybersecurity & Security Platforms
 
 | Project | Description | Stack | Link |
-|--------|-------------|-------|------|
-| **RecruitMyself** | AI recruitment platform with ATS resume scoring, CV optimization, and job matching. Built for a Dubai-based hiring company. | MERN · LLM integrations · PDF/DOCX export | [Live](https://recruitmyself.com) |
-| **SAIF - Cybernet.ae LMS** | Role-based learning management system for cybernet.ae. Supports public users, learners, group admins, and super admins. OTP auth, JWT sessions, multilingual with RTL, dark/light themes. | Next.js · React · JWT · MongoDB | [Live](https://saif.cybernet.ae) |
-| **Hack The Room** | AI-driven cybersecurity LMS with gamified SQL injection training. RAG-based adaptive hinting system personalised via Big Five profiling and behavioral signals. Supports GPT and local LLaMA backends. | Flask · RAG · LLM · Python | - |
-| **AI Children's Book Generator** | SaaS for generating consistent multi-book children's series. Character visual locking, story canon engine, age-appropriate safety filters, DOCX/PDF/EPUB export. | LLM · Knowledge Graphs · RAG · Next.js | - |
-| **Sentinel.AI** | Enterprise SOC platform with real-time threat monitoring, AI-driven incident analysis, MITRE ATT&CK mapping, and SIEM/EDR data ingestion. | MERN · OpenAI · MongoDB · Next.js | - |
-| **JobFit EU - ATS Resume System** | AI resume optimizer for JobFit EU. LlamaParse extraction, GPT-4 keyword analysis and rewriting. ATS-safe output with measurable outcomes. | LlamaParse · GPT-4 · Next.js | [Live](https://job-fit.net) |
-| **Agentic API Testing Platform** | Enterprise API security testing platform. Agentic AI vulnerability detection, RBAC via Ory, audit logging, OpenAI-powered analysis, rate limiting, and Mongo sanitization. | Node.js · Next.js · OpenAI · Ory · MongoDB | [Repo](https://github.com/AbdulAHAD968/Agentic-AI-Driven-Secure-API-Testing-Analysis-Platform) |
-| **RecyCool Concepts** | Waste collection platform - AI plastic valuation, pickup scheduling, driver tracking, wallet payouts. 1,234+ sacks collected, ₦10.8M paid out, 22.3T CO₂ saved. | MERN · JWT · Image Recognition | [Live](https://recycoolconcepts.com) |
-| **VFP - SkyHarvest** | Vertical farming management platform with IoT sensor ingestion, AI crop monitoring, yield optimisation, and real-time dashboards. | Next.js · Node.js · PostgreSQL · LLM/ML | - |
+|---|---|---|---|
+| **SAIF - CyberNet LMS** | Role-based cybersecurity learning management system supporting learners, group administrators, and super administrators. Includes OTP authentication, multilingual support, and RTL layouts. | Next.js · React · JWT · MongoDB | [Live](https://saif.cybernet.ae) |
+| **CyberNet Talent** | Talent platform connecting students and employers through verified skills, project portfolios, certificates, resume analysis, and candidate matching. | Web Application · AI | [Live](https://talents.cybernet.ae) |
+| **Agentic API Testing Platform** | API security testing platform with agentic AI vulnerability analysis, RBAC, audit logging, rate limiting, and request sanitization. | Node.js · Next.js · OpenAI · Ory · MongoDB | [Repo](https://github.com/AbdulAHAD968/Agentic-AI-Driven-Secure-API-Testing-Analysis-Platform) |
+| **CTF Hosting Platform** | CTF management platform with secure authentication, community code rotation, admin controls, and participant whitelisting. | MERN · JWT | [CF1](https://cf1.dev) |
 
 ---
 
-### Web Platforms & E-Commerce
+### Infrastructure, Cloud & DevSecOps
 
 | Project | Description | Stack | Link |
-|--------|-------------|-------|------|
-| **RE/MAX HUB Dubai** | Real estate platform for luxury, off-plan, and investment properties. Lead generation and investor onboarding. | Next.js · TypeScript · Tailwind · Vercel | [Live](https://remaxhubdubai.com) |
-| **ThreadsSave** | Threads video downloader - HD quality, no watermark, no login required. | Next.js · TypeScript | [Live](https://www.threadsvideosaver.com) |
-| **STILO Marketplace** | Sustainable fashion ecommerce - product discovery, seller onboarding, infinite scroll, tax calculations, SEO-optimised. | MERN · Next.js · Tailwind | - |
-| **CTF Hosting Platform** | CTF management platform with secure auth, community code rotation, admin dashboard, and user whitelisting. | MERN · JWT | - |
-| **Nomad Gear** | Camping gear rental platform with AI chatbot, trip-based recommendations, booking flow, and availability management. | Next.js · Node.js · MongoDB · LLM | - |
-| **Pop Playground** | Children's creative studio platform - activity management, gallery, AI chatbot, enrollment, and age-based recommendations. | Next.js · Node.js · MongoDB | - |
-| **Gentleman's Blade** | Barbershop booking platform with real-time availability, conflict resolution, AI appointment assistant, and notification system. | Next.js · Node.js · MongoDB | - |
-| **Florist AI** | Florist ecommerce with AI recommendation engine, order tracking, inventory management, and AI support chatbot. | Next.js · Node.js · MongoDB | - |
+|---|---|---|---|
+| **Apex VPN** | VPN platform operating across 500+ nodes in 20+ countries, with iOS, Android, web, and browser extension clients. Includes AES-256 encryption, zero-log architecture, and RAM-only servers. | Ansible · DigitalOcean · Vultr · Next.js · Docker · Nginx | [Live](https://apexvpn.tech) |
+| **OraFile - MedFilo** | Dental implant passport platform for secure healthcare record management, with AWS-hosted infrastructure and identity-based access controls. | AWS · Fargate · RDS · KMS · Keycloak · JWT | [Live](https://orafile.com) |
+| **CDN Utility** | Cloudinary asset management dashboard with signed server-side uploads, batch processing, and an image transformation playground. | Next.js · TypeScript · Cloudinary · Zustand · Tailwind | [Live](https://cdnutility.vercel.app) · [Repo](https://github.com/AbdulAHAD968/CDN-Utility) |
 
 ---
 
-# Other Repos
+### Web Platforms, SaaS & E-Commerce
 
-[IAC + ML IDS](https://github.com/AbdulAHAD968/IAC-Using-Docker-and-Python) · [AI-SOC-PROTO](https://github.com/AbdulAHAD968/AI-SOC-PROTO) · [Algoremit](https://github.com/AbdulAHAD968/AlgoRemit) · [Network Insight](https://github.com/AbdulAHAD968/NMAP-COMMAND-GENERATOR) · [Rapid Recon](https://github.com/AbdulAHAD968/RUSTSCAN-Command-Generator) · [Directory Scanner](https://github.com/AbdulAHAD968/Gobuster-Command-Generator) · [VLSM Calculator](https://github.com/AbdulAHAD968/VLSM-Calculator) · [BoardHub](https://github.com/AbdulAHAD968/Mini-Trello) · [TypeOn](https://github.com/AbdulAHAD968/Typing-Speed-Tracker) · [PulseWire](https://github.com/AbdulAHAD968/PULSE-WIRE) · [FILE-MORPH](https://github.com/AbdulAHAD968/FILE-MORPH) · [EXPENSE-TRACKER](https://github.com/AbdulAHAD968/EXPENSE-TRACKER) · [QUENCH-THIRST](https://github.com/AbdulAHAD968/QUENCH-THIRST)
+| Project | Description | Stack | Link |
+|---|---|---|---|
+| **CyberNet** | Website for a cybersecurity company offering awareness programs, training, educational resources, and talent development initiatives. | Web Development | [Live](https://cybernet.ae) |
+| **MedFilo** | Corporate website for a healthcare technology company building digital healthcare products. | Web Development | [Live](https://medfilo.com) |
+| **Tibiboo** | Pregnancy journal and baby memory platform for tracking pregnancy milestones, journaling experiences, and preserving memories in a keepsake book. | Web · Mobile Application | [Live](https://tibiboo.com) |
+| **Body By Quinn** | E-commerce platform for wellness and lifestyle products, with an AI assistant experience. | Shopify · AI Integrations | [Live](https://bodybyquinn.com) |
+| **RE/MAX HUB Dubai** | Real estate platform for luxury, off-plan, and investment properties, with lead generation and investor onboarding. | Next.js · TypeScript · Tailwind | [Live](https://remaxhubdubai.com) |
+| **ThreadsSave** | Threads video downloader supporting HD downloads without watermarks or login requirements. | Next.js · TypeScript | [Live](https://www.threadsvideosaver.com) |
+| **STILO Marketplace** | Sustainable fashion e-commerce marketplace with product discovery, seller onboarding, tax calculations, and SEO-focused pages. | MERN · Next.js · Tailwind | - |
+| **Nomad Gear** | Camping gear rental platform with an AI chatbot, trip-based recommendations, booking workflows, and availability management. | Next.js · Node.js · MongoDB · LLM | - |
+| **Pop Playground** | Children's creative studio platform with activity management, galleries, enrollment, and age-based recommendations. | Next.js · Node.js · MongoDB | - |
+| **Gentleman's Blade** | Barbershop booking platform with real-time availability, booking conflict resolution, an AI appointment assistant, and notifications. | Next.js · Node.js · MongoDB | - |
+| **Florist AI** | Florist e-commerce platform with AI-powered product recommendations, order tracking, inventory management, and customer support. | Next.js · Node.js · MongoDB | - |
+
+
+---
+
+### Security & Network Tools
+
+| Project | Description | Link |
+|---|---|---|
+| **IAC + ML IDS** | Intrusion detection research project combining Docker-based infrastructure and Python-based machine learning. | [GitHub](https://github.com/AbdulAHAD968/IAC-Using-Docker-and-Python) |
+| **AI-SOC-PROTO** | Prototype exploring AI-assisted security operations and SOC workflows. | [GitHub](https://github.com/AbdulAHAD968/AI-SOC-PROTO) |
+| **Network Insight** | Nmap command generator for building network scanning commands. | [GitHub](https://github.com/AbdulAHAD968/NMAP-COMMAND-GENERATOR) |
+| **Rapid Recon** | RustScan command generator for network reconnaissance. | [GitHub](https://github.com/AbdulAHAD968/RUSTSCAN-Command-Generator) |
+| **Directory Scanner** | Gobuster command generator for directory and endpoint discovery. | [GitHub](https://github.com/AbdulAHAD968/Gobuster-Command-Generator) |
+| **VLSM Calculator** | Utility for subnet allocation and Variable Length Subnet Mask calculations. | [GitHub](https://github.com/AbdulAHAD968/VLSM-Calculator) |
 
 ---
 
@@ -136,7 +163,6 @@ BS Cybersecurity student at FAST-NUCES Islamabad (CGPA 3.64, 5x Dean's List). 50
 - CWL Red Team Infra Dev (CRT-ID)
 - CWL Red Teaming Associate
 - EC-Council Certified in Cybersecurity
-- Hackivisor Certified Penetration Testing Specialist
 - MongoDB Associate Web Developer
 - CISCO Certified Ethical Hacker
 - SASE Expert - Cato Networks
@@ -146,10 +172,10 @@ BS Cybersecurity student at FAST-NUCES Islamabad (CGPA 3.64, 5x Dean's List). 50
 
 # Awards
 
-- 4x Dean's List - FAST-NUCES (Spring 2024, Fall 2024, Spring 2025, Fall 2025)
-- Gold Medal - FAST-NUCES Spring 2024
-- Silver Medal - FAST-NUCES Fall 2024
-- FAST ISB & FSM Problem Solving Challenge Winner
+- 5x Dean's List - FAST-NUCES (Spring 2024, Fall 2024, Spring 2025, Fall 2025, Spring 2026)
+- Gold Medal - FAST-NUCES (Spring 2024)
+- Silver Medal - FAST-NUCES (Fall 2024)
+- FAST ISB & FSM Problem Solving Challenge Winner (Fall 2024)
 
 ---
 
