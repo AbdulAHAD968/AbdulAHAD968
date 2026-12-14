@@ -17,16 +17,14 @@
 
 I am a software engineer with a focus on AI engineering and cybersecurity. Over the years, I have worked on everything from AI-powered products and business automation to cloud infrastructure and application security. 
 
-I build software and AI automation solutions with [SevenLabs](https://sevenlabs.site).
-
 I try to work on complex problems, understand systems beyond the surface level, and turn ideas into things people can actually use and pay for.
 
 ---
 
 # Currently Working On
 
-- Vulnerability management and application security at Mobilink Bank, working with Rapid7 InsightVM / Nexpose.
-- AI-powered applications and workflow automation through SevenLabs.
+- Vulnerability management and application security, working with Rapid7 InsightVM / Nexpose.
+- AI-powered applications and workflow automation through [SevenLabs](https://sevenlabs.site).
 - Exploring application security, infrastructure security, and practical security automation.
 
 ---
