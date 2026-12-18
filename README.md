@@ -131,10 +131,7 @@ I try to work on complex problems, understand systems beyond the surface level, 
 | **RE/MAX HUB Dubai** | Real estate platform for luxury, off-plan, and investment properties, with lead generation and investor onboarding. | Next.js · TypeScript · Tailwind | [Live](https://remaxhubdubai.com) |
 | **ThreadsSave** | Threads video downloader supporting HD downloads without watermarks or login requirements. | Next.js · TypeScript | [Live](https://www.threadsvideosaver.com) |
 | **STILO Marketplace** | Sustainable fashion e-commerce marketplace with product discovery, seller onboarding, tax calculations, and SEO-focused pages. | MERN · Next.js · Tailwind | - |
-| **Nomad Gear** | Camping gear rental platform with an AI chatbot, trip-based recommendations, booking workflows, and availability management. | Next.js · Node.js · MongoDB · LLM | - |
-| **Pop Playground** | Children's creative studio platform with activity management, galleries, enrollment, and age-based recommendations. | Next.js · Node.js · MongoDB | - |
-| **Gentleman's Blade** | Barbershop booking platform with real-time availability, booking conflict resolution, an AI appointment assistant, and notifications. | Next.js · Node.js · MongoDB | - |
-| **Florist AI** | Florist e-commerce platform with AI-powered product recommendations, order tracking, inventory management, and customer support. | Next.js · Node.js · MongoDB | - |
+
 
 
 ---
